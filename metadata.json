@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nyaruka Transit Command \u0026 Reservation Hub",
+  "description": "A passenger reservation & live tracking system with automatic province detection, routing price estimation, dynamic ETA, and real-time driver position broadcasts using WebSockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
